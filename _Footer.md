@@ -1,0 +1,1 @@
+This project is licensed under the [MIT License](https://choosealicense.com/licenses/mit/) © 2019 Volodymyr Chernetskyi, Andrii Koval
